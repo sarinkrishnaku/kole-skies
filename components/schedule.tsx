@@ -1,10 +1,10 @@
 import { SectionHeading } from './section-heading'
 
 const items = [
-  { time: '7:00', title: 'Welcome and sky basics', text: 'Meet the club and learn how to read the night sky.' },
-  { time: '7:30', title: 'Telescope session', text: 'Take turns at the eyepiece with a guide.' },
-  { time: '8:30', title: 'Constellation walk', text: 'A gentle stroll to spot star patterns by eye.' },
-  { time: '9:30', title: 'Questions and hot tea', text: 'Warm up, ask anything, and share what you saw.' },
+  { time: '8:00', title: 'Welcome and sky basics', text: 'Meet the club and learn how to read the night sky.' },
+  { time: '8:30', title: 'Telescope session', text: 'Take turns at the eyepiece with a guide.' },
+  { time: '9:45', title: 'Constellation walk', text: 'A gentle stroll to spot star patterns by eye.' },
+  { time: '11:00', title: 'Questions and hot tea', text: 'Warm up, ask anything, and share what you saw.' },
 ]
 
 export function Schedule() {

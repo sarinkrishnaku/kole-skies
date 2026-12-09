@@ -2,8 +2,8 @@
 
 import { useEffect, useState } from 'react'
 
-const EVENT_START = new Date('2026-01-17T19:00:00+05:30').getTime()
-const EVENT_END = new Date('2026-01-17T22:00:00+05:30').getTime()
+const EVENT_START = new Date('2027-01-17T19:00:00+05:30').getTime()
+const EVENT_END = new Date('2027-01-17T22:00:00+05:30').getTime()
 
 type Phase = 'upcoming' | 'live' | 'ended'
 

@@ -1,0 +1,77 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-heading: var(--font-bricolage), system-ui, sans-serif;
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+}
+
+:root {
+  color-scheme: dark;
+  /* Navy night sky */
+  --background: #0a1430;
+  --foreground: #f3ecdc;
+  /* Slightly lifted navy for surfaces */
+  --card: #13204a;
+  --card-foreground: #f3ecdc;
+  --popover: #13204a;
+  --popover-foreground: #f3ecdc;
+  /* Warm amber, like a red-filtered torch turned gold */
+  --primary: #f5b544;
+  --primary-foreground: #0a1430;
+  --secondary: #13204a;
+  --secondary-foreground: #f3ecdc;
+  --muted: #13204a;
+  --muted-foreground: #aeb8d1;
+  --accent: #f5b544;
+  --accent-foreground: #0a1430;
+  --destructive: #f87171;
+  --border: rgb(174 184 209 / 0.18);
+  --input: rgb(174 184 209 / 0.3);
+  --ring: #f5b544;
+  --radius: 0.75rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}

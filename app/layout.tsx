@@ -13,7 +13,7 @@ const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'sw
 export const metadata: Metadata = {
   title: 'Kole Skies: A Night of Stargazing | Thrissur Night Sky Club',
   description:
-    'A free, beginner-friendly evening of stargazing at the Kole Wetlands, Thrissur. Sunday, 17 January 2027, 7:00 PM to 10:00 PM.',
+    'A free, beginner-friendly evening of stargazing at the Kole Wetlands, Thrissur. Sunday, 17 January 2027, 8:00 PM to 12:00 AM.',
   generator: 'v0.app',
   icons: {
     icon: [

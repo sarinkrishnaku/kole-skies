@@ -40,7 +40,7 @@ export function Hero() {
               <CalendarDays className="size-5 text-primary" aria-hidden="true" />
               <span className="sr-only">Date and time</span>
             </dt>
-            <dd>Sunday, 17 January 2027 · 7:00 PM to 10:00 PM</dd>
+            <dd>Sunday, 17 January 2027 · 8:00 PM to 12:00 AM</dd>
           </div>
           <div className="flex items-center gap-2">
             <dt>

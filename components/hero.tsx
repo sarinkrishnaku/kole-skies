@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import { CalendarDays, MapPin } from 'lucide-react'
+import { Countdown } from '@/components/countdown'
 
 export function Hero() {
   return (
@@ -49,6 +50,7 @@ export function Hero() {
             <dd>Kole Wetlands, Thrissur</dd>
           </div>
         </dl>
+        <Countdown />
         <div>
           <a
             href="#reserve"
